@@ -141,6 +141,7 @@ jobs:
           --with-version-opt=${GITHUB_ACTOR}-${GITHUB_SHA}
           --with-boot-jdk=${{ steps.bootjdk.outputs.path }}
           --with-jtreg=${{ steps.jtreg.outputs.path }}
+          --with-jvm-features=shenandoahgc,-jvmci
           --with-zlib=system
           --with-stdc++lib=dynamic
           --with-toolchain-type=clang
