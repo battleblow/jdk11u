@@ -23,6 +23,9 @@
  */
 
 #include <stdlib.h>
+#ifdef __FreeBSD__
+#include <machine/sysarch.h>
+#endif
 #include <jni.h>
 #include "libproc.h"
 
